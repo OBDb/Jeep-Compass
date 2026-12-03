@@ -530,7 +530,7 @@
   "signals": [
     {"id": "COMPASS_MPROP_CMD", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "M-Prop injection command"}
   ]},
-{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "18E8"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2024, 2025], "from": 2027 },
+{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "18E8"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2021, 2022, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "COMPASS_DPF_FLOW_RES", "path": "Emissions", "fmt": { "len": 16, "max": 6.55, "div": 10000, "unit": "scalar" }, "name": "Particulate filter flow resistance"}
   ]},
@@ -558,7 +558,7 @@
   "signals": [
     {"id": "COMPASS_RAIL_PRESS", "path": "Engine", "fmt": { "len": 16, "max": 3000, "div": 20, "unit": "bars" }, "name": "Fuel rail pressure measured"}
   ]},
-{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "194F"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2024, 2025], "from": 2027 },
+{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "194F"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2021, 2022, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "COMPASS_OIL_PUMP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable oil pump position"}
   ]},
