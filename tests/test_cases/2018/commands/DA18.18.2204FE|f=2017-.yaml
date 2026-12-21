@@ -1,8 +1,8 @@
 command_id: DA18.18.2204FE|f=2017-
 test_cases:
 - expected_values:
-    COMPASS_ATF_T_4THGEN: 6
-  response: 18DAF118046204FE2E
+    COMPASS_ATF_T_4THGEN: 5
+  response: 18DAF118046204FE2D
 - expected_values:
     COMPASS_ATF_T_4THGEN: 76
   response: 18DAF118046204FE74
