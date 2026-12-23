@@ -1,0 +1,29 @@
+command_id: DA10.10.22192B
+test_cases:
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 64865
+  response: 18DAF1100562192BFD61
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 64993
+  response: 18DAF1100562192BFDE1
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 65098
+  response: 18DAF1100562192BFE4A
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 65194
+  response: 18DAF1100562192BFEAA
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 65199
+  response: 18DAF1100562192BFEAF
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 65203
+  response: 18DAF1100562192BFEB3
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 65249
+  response: 18DAF1100562192BFEE1
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 65276
+  response: 18DAF1100562192BFEFC
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 65345
+  response: 18DAF1100562192BFF41

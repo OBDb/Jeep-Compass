@@ -1,0 +1,11 @@
+command_id: DA10.10.221845
+test_cases:
+- expected_values:
+    COMPASS_CANISTER_CHG: 51.7
+  response: 18DAF110056218450205
+- expected_values:
+    COMPASS_CANISTER_CHG: 52.8
+  response: 18DAF110056218450210
+- expected_values:
+    COMPASS_CANISTER_CHG: 62.5
+  response: 18DAF110056218450271
