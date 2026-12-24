@@ -1,5 +1,11 @@
 command_id: DA40.40.221004|f=2017-
 test_cases:
 - expected_values:
+    COMPASS_BATT_V_BCM: 12.2
+  response: 18DAF140046210047A
+- expected_values:
     COMPASS_BATT_V_BCM: 12.4
   response: 18DAF140046210047C
+- expected_values:
+    COMPASS_BATT_V_BCM: 12.7
+  response: 18DAF140046210047F
