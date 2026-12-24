@@ -526,39 +526,39 @@
   "signals": [
     {"id": "COMPASS_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "1845"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "1845"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_CANISTER_CHG", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "percent" }, "name": "Canister charge"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "1862"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "1862"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_THROTTLE_BODY_OPENING", "path": "Engine", "fmt": { "len": 8, "max": 6.22, "mul": 0.024414, "unit": "percent" }, "name": "Throttle body opening"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "1891"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "1891"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_KNOCK_V_CYL_1", "path": "Battery", "fmt": { "len": 16, "max": 327675, "mul": 5, "unit": "millivolts" }, "name": "Knock voltage, cylinder 1"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "1892"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "1892"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_KNOCK_V_CYL_2_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Knock voltage, cylinder 2, raw"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "189A"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "189A"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_EGR_VLV_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 131, "div": 500, "unit": "percent" }, "name": "Exhaust gas recirculation valve duty"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "18A8"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "18A8"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_LAMBDA_HEATER_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Lambda heater duty"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "18AD"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "18AD"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_ENG_TQ_DA10", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "18B1"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "18B1"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_ENG_TQ_DA10_2", "path": "Engine", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "18BA"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "18BA"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_EXH_GAS_T", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "celsius" }, "name": "Exhaust gas temperature"}
   ]},
@@ -566,7 +566,7 @@
   "signals": [
     {"id": "COMPASS_MPROP_CMD", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "M-Prop injection command"}
   ]},
-{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "18E8"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2021, 2022, 2024, 2025], "from": 2027 },
+{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "18E8"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2021, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "COMPASS_DPF_FLOW_RES", "path": "Emissions", "fmt": { "len": 16, "max": 6.55, "div": 10000, "unit": "scalar" }, "name": "Particulate filter flow resistance"}
   ]},
@@ -574,15 +574,15 @@
   "signals": [
     {"id": "COMPASS_VSS_ECU", "path": "Movement", "fmt": { "len": 16, "max": 300, "unit": "kilometersPerHour" }, "name": "Vehicle speed, engine computer", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "192B"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "192B"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_CRUISE_CTRL_TGT_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Cruise control, target, raw"}
   ]},
-{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "192D"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2021, 2022, 2024, 2025], "from": 2027 },
+{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "192D"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2021, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "COMPASS_GEAR_ECU", "path": "Transmission", "fmt": { "len": 8, "max": 9, "unit": "scalar" }, "name": "Gear engaged"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "192F"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "192F"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_AC_P_DA10", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "unknown" }, "name": "Air conditioning pressure"}
   ]},
@@ -590,7 +590,7 @@
   "signals": [
     {"id": "COMPASS_IAT_TURBO", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "mul": 2, "div": 100, "add": -40, "unit": "celsius" }, "name": "IAT post-intercooler"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "193A"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "193A"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_TURBO_BOOST_ACTUATOR", "path": "Engine", "fmt": { "len": 8, "max": 99.22, "min": -100, "mul": 7813, "div": 10000, "sign": true, "unit": "percent" }, "name": "Turbo boost actuator duty"}
   ]},
@@ -606,7 +606,7 @@
   "signals": [
     {"id": "COMPASS_RAIL_PRESS", "path": "Engine", "fmt": { "len": 16, "max": 3000, "div": 20, "unit": "bars" }, "name": "Fuel rail pressure measured"}
   ]},
-{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "194F"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2021, 2022, 2024, 2025], "from": 2027 },
+{ "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "194F"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2021, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "COMPASS_OIL_PUMP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable oil pump position"}
   ]},
@@ -618,19 +618,19 @@
   "signals": [
     {"id": "COMPASS_TURBO_BOOST_ADC", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "millivolts" }, "name": "Turbo boost ADC"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "196F"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "196F"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_VARIABLE_VLV_TIM_PHASE", "path": "Engine", "fmt": { "len": 8, "max": 99.6, "mul": 25, "div": 64, "unit": "percent" }, "name": "Variable valve timing phase duty"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "198C"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "198C"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_VARIABLE_VLV_TIM_OPERATION", "path": "Engine", "fmt": {"bix": 3, "len": 5, "max": 31, "unit": "scalar" }, "name": "Variable valve timing operation mode"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "19BD"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "19BD"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_BAT_ST_CHG", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Battery state of charge"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2005"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2005"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "COMPASS_MAX_RPM_REACHED", "path": "Movement", "fmt": { "len": 8, "max": 5080, "min": -5120, "mul": 40, "sign": true, "unit": "celsius" }, "name": "Max RPM reached"}
   ]},
@@ -662,19 +662,19 @@
   "signals": [
     {"id": "COMPASS_EGR_COOLER_T", "path": "Engine", "fmt": { "len": 16, "max": 900, "min": -40, "mul": 2, "div": 100, "add": -40, "unit": "celsius" }, "name": "Exhaust gas recirculation cooler downstream temperature"}
   ]},
-{ "hdr": "DA18", "cmd": {"22": "1D07"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "DA18", "cmd": {"22": "1D07"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021], "from": 2024 },
   "signals": [
     {"id": "COMPASS_AT_OUTPUT_RPM", "path": "Transmission", "fmt": { "len": 8, "max": 6375, "mul": 25, "unit": "rpm" }, "name": "Transmission output speed"}
   ]},
-{ "hdr": "DA18", "cmd": {"22": "1D08"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "DA18", "cmd": {"22": "1D08"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021], "from": 2024 },
   "signals": [
     {"id": "COMPASS_AT_INPUT_RPM", "path": "Transmission", "fmt": { "len": 8, "max": 6375, "mul": 25, "unit": "rpm" }, "name": "Transmission input speed"}
   ]},
-{ "hdr": "DA18", "cmd": {"22": "1D09"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "DA18", "cmd": {"22": "1D09"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021], "from": 2024 },
   "signals": [
     {"id": "COMPASS_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Automatic transmission temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "DA18", "cmd": {"22": "1D12"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "DA18", "cmd": {"22": "1D12"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021], "from": 2024 },
   "signals": [
     {"id": "COMPASS_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear"}
   ]},
@@ -715,7 +715,7 @@
   "signals": [
     {"id": "COMPASS_MODEL_YEAR", "path": "Details", "fmt": { "len": 8, "max": 2225, "add": 2000, "unit": "scalar" }, "name": "Model year"}
   ]},
-{ "hdr": "DA40", "rax": "40", "cmd": {"22": "1004"}, "freq": 30, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2021, 2022, 2024, 2025], "from": 2027 },
+{ "hdr": "DA40", "rax": "40", "cmd": {"22": "1004"}, "freq": 30, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2021, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "COMPASS_BATT_V_BCM", "path": "Battery", "fmt": { "len": 8, "max": 25, "div": 10, "unit": "volts" }, "name": "Battery voltage, BCM"}
   ]},

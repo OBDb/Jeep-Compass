@@ -1,0 +1,8 @@
+command_id: DA18.221D09|f=2017-
+test_cases:
+- expected_values:
+    COMPASS_ATF_T: 84
+  response: 18DAF11804621D0986
+- expected_values:
+    COMPASS_ATF_T: 85
+  response: 18DAF11804621D0987

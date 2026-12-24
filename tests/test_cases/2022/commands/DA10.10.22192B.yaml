@@ -1,0 +1,5 @@
+command_id: DA10.10.22192B
+test_cases:
+- expected_values:
+    COMPASS_CRUISE_CTRL_TGT_RAW: 63586
+  response: 18DAF1100562192BF862
