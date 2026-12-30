@@ -1,5 +1,8 @@
 command_id: DA10.10.22192D|din=03
 test_cases:
 - expected_values:
+    COMPASS_GEAR_ECU: 4
+  response: 18DAF1100562192D04A0
+- expected_values:
     COMPASS_GEAR_ECU: 5
   response: 18DAF1100562192D0500
