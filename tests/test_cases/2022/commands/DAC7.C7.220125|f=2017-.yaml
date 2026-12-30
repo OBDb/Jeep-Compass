@@ -1,6 +1,11 @@
 command_id: DAC7.C7.220125|f=2017-
 test_cases:
 - expected_values:
+    COMPASS_TID_RL: 3080212
+  response: |-
+    18DAF1C7100D620125002F00
+    18DAF1C7211400AE0083AF00
+- expected_values:
     COMPASS_TID_RL: 4718746
   response: |-
     18DAF1C7100D620125004800

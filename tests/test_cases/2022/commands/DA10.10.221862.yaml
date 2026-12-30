@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     COMPASS_THROTTLE_BODY_OPENING: 0
   response: 18DAF110056218620000
+- expected_values:
+    COMPASS_THROTTLE_BODY_OPENING: 0
+  response: 18DAF110056218620023
+- expected_values:
+    COMPASS_THROTTLE_BODY_OPENING: 0
+  response: 18DAF110056218620029

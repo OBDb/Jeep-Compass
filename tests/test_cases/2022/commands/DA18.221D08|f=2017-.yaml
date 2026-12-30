@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     COMPASS_AT_INPUT_RPM: 0
   response: 18DAF11804621D0800
+- expected_values:
+    COMPASS_AT_INPUT_RPM: 1075
+  response: 18DAF11804621D082B
+- expected_values:
+    COMPASS_AT_INPUT_RPM: 1650
+  response: 18DAF11804621D0842
