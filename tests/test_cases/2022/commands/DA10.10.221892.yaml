@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COMPASS_KNOCK_V_CYL_2_RAW: 36862
   response: 18DAF110056218928FFE
+- expected_values:
+    COMPASS_KNOCK_V_CYL_2_RAW: 53247
+  response: 18DAF11005621892CFFF

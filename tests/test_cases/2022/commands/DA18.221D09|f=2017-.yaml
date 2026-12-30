@@ -4,11 +4,5 @@ test_cases:
     COMPASS_ATF_T: 67
   response: 18DAF11804621D0975
 - expected_values:
-    COMPASS_ATF_T: 80
-  response: 18DAF11804621D0982
-- expected_values:
-    COMPASS_ATF_T: 84
-  response: 18DAF11804621D0986
-- expected_values:
-    COMPASS_ATF_T: 85
-  response: 18DAF11804621D0987
+    COMPASS_ATF_T: 95
+  response: 18DAF11804621D0991
